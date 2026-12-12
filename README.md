@@ -4,7 +4,7 @@
 <p align="center">I build polished web experiences and practical AI-powered products.</p>
 
 <p align="center">
-  <a href="https://faizansaiyed.vercel.app/">Portfolio</a> ·
+  <a href="https://faizansaiyed.in/">Portfolio</a> ·
   <a href="https://www.linkedin.com/in/faizanahmed-saiyed/">LinkedIn</a> ·
   <a href="mailto:faizansy17@gmail.com">Email</a>
 </p>
@@ -56,7 +56,7 @@ I'm interested in Frontend Engineer, Software Engineer, and Forward Deployed Eng
 
 ## 🌐 Find Me Online
 
-- Portfolio: [faizansaiyed.vercel.app](https://faizansaiyed.vercel.app/)
+- Portfolio: [faizansaiyed.in](https://faizansaiyed.in/)
 - LinkedIn: [linkedin.com/in/faizanahmed-saiyed](https://www.linkedin.com/in/faizanahmed-saiyed/)
 - Email: [faizansy17@gmail.com](mailto:faizansy17@gmail.com)
 
