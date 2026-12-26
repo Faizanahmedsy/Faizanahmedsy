@@ -57,6 +57,9 @@ I'm interested in Frontend Engineer, Software Engineer, and Forward Deployed Eng
 ## 🌐 Find Me Online
 
 - Portfolio: [faizansaiyed.in](https://faizansaiyed.in/)
+- Ustad Billu, my tech channel in simple Hindi: [ustadbillu.in](https://ustadbillu.in)
+- Billu Class, free visual lessons for DSA, AWS and AI: [ustadbillu.in/class](https://ustadbillu.in/class)
+- Blog: [faizansaiyed.in/blog](https://faizansaiyed.in/blog)
 - LinkedIn: [linkedin.com/in/faizanahmed-saiyed](https://www.linkedin.com/in/faizanahmed-saiyed/)
 - Email: [faizansy17@gmail.com](mailto:faizansy17@gmail.com)
 
