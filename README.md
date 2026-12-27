@@ -15,7 +15,7 @@
 
 I'm Faizanahmed Saiyed, also spelled Faizan Saiyed, a Software Engineer based in Ahmedabad, India, with 3+ years of professional experience building and shipping software.
 
-My strongest area is frontend engineering with React, Next.js, and TypeScript. I also work across backend APIs and AI-enabled features, which helps me take ideas from interface to implementation.
+I'm an expert in React, Next.js and Claude Code. I also work across backend APIs and AI-enabled features, which helps me take ideas from interface to implementation.
 
 - 🧩 Build responsive, maintainable applications with React, Next.js, and TypeScript.
 - 🤖 Develop AI-powered features using Python, FastAPI, LangChain, and RAG.
@@ -23,7 +23,7 @@ My strongest area is frontend engineering with React, Next.js, and TypeScript. I
 - 🤝 Enjoy collaborating with teams and mentoring developers.
 - 🎓 B.Tech in Information Technology, Silver Oak University.
 
-I'm interested in Frontend Engineer, Software Engineer, and Forward Deployed Engineer (FDE) roles where I can combine product thinking, engineering, and AI.
+I'm interested in Software Engineer and Forward Deployed Engineer (FDE) roles where I can combine product thinking, engineering, and AI.
 
 ---
 
