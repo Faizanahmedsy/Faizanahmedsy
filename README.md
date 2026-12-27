@@ -1,5 +1,5 @@
-<h1 align="center">Hi, I'm Faizan Ahmed 👋</h1>
-<h3 align="center">Software Engineer | Frontend, Full-Stack & GenAI</h3>
+<h1 align="center">Hi, I'm Faizan Saiyed (Faizanahmed) 👋</h1>
+<h3 align="center">Software Engineer | React, Next.js, Claude Code, Full-Stack & GenAI</h3>
 
 <p align="center">I build polished web experiences and practical AI-powered products.</p>
 
