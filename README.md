@@ -13,7 +13,7 @@
 
 ## 👨‍💻 About Me
 
-I'm a Software Engineer based in Ahmedabad, India, with 3+ years of professional experience building and shipping software.
+I'm Faizanahmed Saiyed, also spelled Faizan Saiyed, a Software Engineer based in Ahmedabad, India, with 3+ years of professional experience building and shipping software.
 
 My strongest area is frontend engineering with React, Next.js, and TypeScript. I also work across backend APIs and AI-enabled features, which helps me take ideas from interface to implementation.
 
@@ -51,6 +51,14 @@ I'm interested in Frontend Engineer, Software Engineer, and Forward Deployed Eng
 - **End-to-end delivery:** Connecting frontend applications to APIs, databases, and authentication flows.
 - **AI product development:** Turning LLM capabilities into useful product features.
 - **Engineering quality:** Maintainable code, testing, clear documentation, and practical trade-offs.
+
+---
+
+## 📦 Projects
+
+- [Prompt Studio](https://github.com/Faizanahmedsy/prompt-studio): turns a plan into the exact prompt for Claude Code, with an [MCP server](https://github.com/Faizanahmedsy/prompt-studio-mcp)
+- [Billu Class](https://github.com/Faizanahmedsy/cheatjs): free visual lessons for DSA, AWS, AI and system design
+- [Next.js 16 boilerplate](https://github.com/Faizanahmedsy/best-nextjs-16-react-19-boilerplate): the setup I start projects with
 
 ---
 
